@@ -1,11 +1,11 @@
-# Movie Review Sentiment Analyzer 🎬
+# Fine_Tune - Movie Sentiment Analyzer 🎬
 
-AI model that predicts if a movie review is POSITIVE or NEGATIVE.
+Fine-tuned DistilBERT on IMDB dataset to predict POSITIVE / NEGATIVE.
 
-## Model
-- DistilBERT Fine-tuned on IMDB Dataset
+## Results
 - Final Loss: 0.29
 - Accuracy: ~89%
+- Test: 5/5 Passed
 
 ## How to Run
 pip install -r requirements.txt
@@ -14,6 +14,3 @@ python fine_tune.py
 ## Example
 Input: "This movie was amazing!"
 Output: POSITIVE - 95.9% sure
-
-## Built By
-Day 91-96 Project
