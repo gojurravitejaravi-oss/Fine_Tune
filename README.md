@@ -2,7 +2,7 @@
 
 A Streamlit app that labels a movie review as positive or negative using DistilBERT.
 
-🔗 **Live Demo:** https://finetune-ezf5y6v93nayxjyxlpsxds.streamlit.app/
+🔗 **Live Demo:** [Vercel](https://fine-tune-tan.vercel.app/) · [Streamlit](https://finetune-ezf5y6v93nayxjyxlpsxds.streamlit.app/)
 
 ## ✨ Features
 - Type a review and get a Positive or Negative label with a model score
